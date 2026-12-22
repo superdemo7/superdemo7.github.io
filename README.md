@@ -11,3 +11,11 @@ python -m http.server 8765
 ```
 
 Luego abre `http://127.0.0.1:8765`.
+
+## CV en PDF
+
+Los dos PDF que descarga la página salen de `cv/plantilla.html`. Si cambias un dato en `index.html`, cámbialo también ahí y vuelve a generarlos (Windows, con Edge instalado):
+
+```
+pwsh cv/generar.ps1
+```

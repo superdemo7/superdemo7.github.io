@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Arturo Mandujano, CV</title>
+    <script>
+      (function () {
+        var lang = new URLSearchParams(location.search).get("lang") === "en" ? "en" : "es";
+        document.documentElement.lang = lang;
+        document.documentElement.dataset.lang = lang;
+        document.title =
+          lang === "en"
+            ? "Arturo Mandujano, full-stack developer (CV)"
+            : "Arturo Mandujano, desarrollador full stack (CV)";
+      })();
+    </script>
+    <style>
+      @page {
+        size: letter;
+        margin: 15mm 17mm;
+      }
+
+      :root {
+        color-scheme: light;
+        --ink: #1d1d1f;
+        --muted: #3a3a3c;
+        --line: #c4c4ca;
+        --accent: #16325c;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html[data-lang="es"] [data-i18n="en"],
+      html[data-lang="en"] [data-i18n="es"] {
+        display: none;
+      }
+
+      body {
+        max-width: 182mm;
+        margin: 0 auto;
+        background: #fff;
+        color: var(--ink);
+        font: 10pt/1.42 "Segoe UI", system-ui, sans-serif;
+      }
+
+      @media screen {
+        body {
+          padding: 15mm 0;
+        }
+      }
+
+      h1,
+      h2,
+      h3,
+      p,
+      ul,
+      dl,
+      dd {
+        margin: 0;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-weight: 600;
+      }
+
+      h1 {
+        font-size: 26pt;
+        line-height: 1.05;
+        letter-spacing: -0.025em;
+      }
+
+      h2 {
+        margin: 5.2mm 0 2mm;
+        padding-top: 2.6mm;
+        border-top: 0.3mm solid var(--line);
+        color: var(--accent);
+        font-size: 12.5pt;
+        line-height: 1.2;
+        break-after: avoid;
+      }
+
+      h3 {
+        font-size: 10.5pt;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .puesto {
+        margin-top: 1mm;
+        color: var(--accent);
+        font-size: 13pt;
+      }
+
+      .contacto {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4mm 4.5mm;
+        margin-top: 2.6mm;
+        padding: 0;
+        color: var(--muted);
+        font-size: 9pt;
+        list-style: none;
+      }
+
+      .perfil {
+        margin-top: 3.6mm;
+      }
+
+      .fila {
+        display: flex;
+        justify-content: space-between;
+        gap: 6mm;
+        break-inside: avoid;
+      }
+
+      .fila + .fila {
+        margin-top: 0.8mm;
+      }
+
+      .fechas {
+        flex: none;
+        color: var(--muted);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .logros {
+        margin-top: 1.4mm;
+        padding-left: 4.4mm;
+      }
+
+      .logros li {
+        break-inside: avoid;
+      }
+
+      .logros li + li {
+        margin-top: 0.9mm;
+      }
+
+      .logros li::marker {
+        color: var(--accent);
+      }
+
+      .sitio + .sitio {
+        margin-top: 1.4mm;
+      }
+
+      .sitio {
+        break-inside: avoid;
+      }
+
+      .sitio a {
+        color: var(--accent);
+      }
+
+      .habilidades > div {
+        display: grid;
+        grid-template-columns: 36mm 1fr;
+        gap: 4mm;
+      }
+
+      .habilidades > div + div {
+        margin-top: 0.7mm;
+      }
+
+      .habilidades dt {
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Arturo Mandujano</h1>
+      <p class="puesto">
+        <span data-i18n="es">Desarrollador full stack</span>
+        <span data-i18n="en">Full-stack developer</span>
+      </p>
+      <ul class="contacto">
+        <li>Guadalajara, Jalisco, <span data-i18n="es">México</span><span data-i18n="en">Mexico</span></li>
+        <li><a href="mailto:ajmv25798@live.com">ajmv25798@live.com</a></li>
+        <li><a href="tel:+523314768218">+52 33 1476 8218</a></li>
+        <li><a href="https://superdemo7.github.io/">superdemo7.github.io</a></li>
+        <li><a href="https://github.com/superdemo7">github.com/superdemo7</a></li>
+      </ul>
+      <p class="perfil">
+        <span data-i18n="es">Llevo más de 8 años construyendo el e-commerce y la plataforma comercial de PromoSelect, desde que alguien busca un producto hasta que se factura. Busco trabajo de desarrollo web: remoto, con empresas de México o del extranjero, o presencial en la zona metropolitana de Guadalajara.</span>
+        <span data-i18n="en">I have spent more than 8 years building PromoSelect’s e-commerce store and commercial platform, from the first product search to the final invoice. I am looking for web development work: remote, with companies in Mexico or abroad, or on-site in the Guadalajara area.</span>
+      </p>
+    </header>
+
+    <section>
+      <h2><span data-i18n="es">Experiencia</span><span data-i18n="en">Experience</span></h2>
+      <div class="fila">
+        <h3>
+          <span data-i18n="es">Desarrollador web, PromoSelect</span>
+          <span data-i18n="en">Web developer, PromoSelect</span>
+        </h3>
+        <p class="fechas">
+          <span data-i18n="es">agosto 2018 – actualidad</span>
+          <span data-i18n="en">August 2018 – present</span>
+        </p>
+      </div>
+      <ul class="logros">
+        <li>
+          <span data-i18n="es">Dirigí la arquitectura y el desarrollo full stack de la tienda en línea (Next.js, React, Algolia), con más de 15,000 productos activos de 77 proveedores, y lideré un equipo de 6&nbsp;desarrolladores.</span>
+          <span data-i18n="en">I directed the architecture and full-stack development of the online store (Next.js, React, Algolia), with more than 15,000 active products from 77 suppliers, and led a team of 6&nbsp;developers.</span>
+        </li>
+        <li>
+          <span data-i18n="es">Soy el autor principal del backend y del admin (PHP, Symfony, Vue, Nuxt) con los que ventas arma la cotización, sigue el negocio y lo convierte en orden: más de 4,000 cotizaciones y 1,300 órdenes en 2026.</span>
+          <span data-i18n="en">I am the principal author of the backend and the admin (PHP, Symfony, Vue, Nuxt) that sales uses to build a quote, follow the deal and turn it into an order: more than 4,000 quotes and 1,300 orders in 2026.</span>
+        </li>
+        <li>
+          <span data-i18n="es">Diseñé y construí el flujo de cotización, el checkout en dos pasos, los pagos con Openpay y la facturación electrónica (Alegra/SAT).</span>
+          <span data-i18n="en">I designed and built the quote flow, the two-step checkout, online payments with Openpay, and e-invoicing for Mexico’s tax authority (Alegra/SAT).</span>
+        </li>
+        <li>
+          <span data-i18n="es">Integré Algolia para optimizar el rendimiento del catálogo y conecté la operación comercial con el CRM Zoho.</span>
+          <span data-i18n="en">I integrated Algolia to optimize catalog performance and connected the commercial operation to Zoho CRM.</span>
+        </li>
+        <li>
+          <span data-i18n="es">Implementé CI/CD con GitLab, entornos en Docker y metodología ágil.</span>
+          <span data-i18n="en">I set up CI/CD with GitLab, Docker environments, and agile ways of working.</span>
+        </li>
+        <li>
+          <span data-i18n="es">Desarrollé soluciones internas con inteligencia artificial para la productividad y la toma de decisiones.</span>
+          <span data-i18n="en">I built internal AI solutions for productivity and decision-making.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span data-i18n="es">Sitios en línea</span><span data-i18n="en">Live sites</span></h2>
+      <p class="sitio">
+        <strong>PromoSelect</strong>, <a href="https://promoselect.com.mx/">promoselect.com.mx</a>.
+        <span data-i18n="es">Tienda de artículos promocionales: buscador, listado, checkout y pago en línea. Next.js, React, Algolia.</span>
+        <span data-i18n="en">Store for promotional products: search, listing, checkout and online payment. Next.js, React, Algolia.</span>
+      </p>
+      <p class="sitio">
+        <strong>InBike Studio</strong>, <a href="https://www.inbikestudio.com/">inbikestudio.com</a>.
+        <span data-i18n="es">Sitio de un estudio de ciclismo indoor: clases, membresías y reserva desde la cuenta. Fui el autor. Next.js.</span>
+        <span data-i18n="en">Site for an indoor cycling studio: classes, memberships and booking from the account. I built it. Next.js.</span>
+      </p>
+      <p class="sitio">
+        <strong>Suitup</strong>, <a href="https://suitupmx.com/">suitupmx.com</a>.
+        <span data-i18n="es">Kits de regalo y onboarding para empresas. Construí el carrito, el checkout, el pago con Openpay y el PDF de la orden de venta. Next.js, React, TypeScript, Strapi, Supabase.</span>
+        <span data-i18n="en">Gift and onboarding kits for companies. I built the cart, the checkout, the Openpay payment and the sales order PDF. Next.js, React, TypeScript, Strapi, Supabase.</span>
+      </p>
+    </section>
+
+    <section>
+      <h2><span data-i18n="es">Habilidades</span><span data-i18n="en">Skills</span></h2>
+      <dl class="habilidades">
+        <div>
+          <dt><span data-i18n="es">Lenguajes</span><span data-i18n="en">Programming</span></dt>
+          <dd>PHP, JavaScript, TypeScript</dd>
+        </div>
+        <div>
+          <dt>Frontend</dt>
+          <dd>Vue, Nuxt, React, Next.js</dd>
+        </div>
+        <div>
+          <dt><span data-i18n="es">Backend y búsqueda</span><span data-i18n="en">Backend and search</span></dt>
+          <dd>Symfony, Algolia</dd>
+        </div>
+        <div>
+          <dt>DevOps</dt>
+          <dd>Docker, GitLab CI, Grafana, Loki</dd>
+        </div>
+        <div>
+          <dt><span data-i18n="es">Calidad</span><span data-i18n="en">Code quality</span></dt>
+          <dd>PHPUnit, Psalm, Composer, Renovate</dd>
+        </div>
+        <div>
+          <dt><span data-i18n="es">Datos</span><span data-i18n="en">Data</span></dt>
+          <dd>
+            <span data-i18n="es">Analítica y modelado de datos</span>
+            <span data-i18n="en">Data analytics and data modeling</span>
+          </dd>
+        </div>
+        <div>
+          <dt><span data-i18n="es">Idiomas</span><span data-i18n="en">Languages</span></dt>
+          <dd>
+            <span data-i18n="es">Español nativo, inglés avanzado</span>
+            <span data-i18n="en">Native Spanish, advanced English</span>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <section>
+      <h2><span data-i18n="es">Formación</span><span data-i18n="en">Education</span></h2>
+      <div class="fila">
+        <p>
+          <strong><span data-i18n="es">Licenciatura en ingeniería de software</span><span data-i18n="en">Bachelor’s degree in software engineering</span></strong>, CETI, Guadalajara. <span data-i18n="es">Titulado.</span><span data-i18n="en">Degree awarded.</span>
+        </p>
+        <p class="fechas">2018 – 2022</p>
+      </div>
+      <div class="fila">
+        <p>
+          <strong><span data-i18n="es">Bachillerato técnico</span><span data-i18n="en">Technical high school</span></strong>, CETI, Guadalajara
+        </p>
+        <p class="fechas">2013 – 2018</p>
+      </div>
+    </section>
+  </body>
+</html>
