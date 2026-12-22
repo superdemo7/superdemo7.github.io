@@ -71,8 +71,7 @@ a:hover {
 }
 
 button:active,
-.button:active,
-.card-link:active {
+.button:active {
   transform: scale(0.97);
   transition: transform 100ms ease-out;
 }
@@ -170,19 +169,11 @@ html[data-lang="en"] [data-set-lang="en"] {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(16rem, 0.85fr);
-  gap: 2.5rem 3rem;
-  align-items: end;
+  grid-template-columns: minmax(0, 1fr) clamp(15rem, 32vw, 23rem);
+  gap: 2.5rem 4rem;
+  align-items: center;
   padding-top: 3.5rem;
   padding-bottom: 1rem;
-}
-
-.kicker {
-  margin: 0;
-  color: var(--muted);
-  font-size: 0.78rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
 }
 
 h1,
@@ -195,8 +186,8 @@ h3 {
 }
 
 h1 {
-  margin: 0.35rem 0 1rem;
-  font-size: clamp(3.1rem, 8vw, 6.4rem);
+  margin: 0;
+  font-size: clamp(3.1rem, 8vw, 6rem);
   line-height: 0.92;
 }
 
@@ -212,12 +203,30 @@ h3 {
   scroll-margin-top: 5.5rem;
 }
 
+.headline {
+  margin: 1.4rem 0;
+  color: var(--accent);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
 .lead {
   max-width: 38rem;
   margin: 0;
   font-size: 1.25rem;
   line-height: 1.4;
   text-wrap: pretty;
+}
+
+.hero-stack {
+  margin: 1.1rem 0 0;
+  font-weight: 600;
+}
+
+.nowrap {
+  white-space: nowrap;
 }
 
 .seeking,
@@ -231,7 +240,7 @@ h3 {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 1.25rem;
+  gap: 0.9rem 1.25rem;
   margin: 1.6rem 0 0;
 }
 
@@ -257,33 +266,6 @@ h3 {
   font-weight: 600;
 }
 
-.facts {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  margin: 2.2rem 0 0;
-  max-width: 28rem;
-}
-
-.facts div {
-  border-top: 1px solid var(--line);
-  padding-top: 0.7rem;
-}
-
-.facts dt {
-  color: var(--muted);
-  font-size: 0.78rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.facts dd {
-  margin: 0.2rem 0 0;
-  font-size: 1.8rem;
-  letter-spacing: -0.03em;
-  font-variant-numeric: tabular-nums;
-}
-
 .stage {
   margin: 0;
   background: var(--stage);
@@ -294,14 +276,16 @@ h3 {
 .stage img {
   display: block;
   width: 100%;
-  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: top;
 }
 
 #trabajo,
 #tienda,
 #plataforma,
 #inbike,
-#proyectos,
+#suitup,
 #habilidades,
 #experiencia,
 #formacion,
@@ -320,64 +304,21 @@ h3 {
   color: var(--muted);
 }
 
-.film-track {
-  display: flex;
-  gap: 1rem;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  overscroll-behavior-x: contain;
-  padding-bottom: 0.5rem;
-  cursor: grab;
-}
-
-.film-track.is-dragging {
-  cursor: grabbing;
-  scroll-snap-type: none;
-  user-select: none;
-}
-
-.film-card {
-  flex: 0 0 min(78vw, 26rem);
-  scroll-snap-align: start;
-  background: var(--stage);
-  border-radius: 1.25rem;
-}
-
-.card-link {
-  display: block;
-  height: 100%;
-  padding: 1.1rem 1.1rem 1.3rem;
-  color: inherit;
-  text-decoration: none;
-}
-
-.card-link p {
-  margin: 0.35rem 0 0;
-  color: var(--muted);
-}
-
-.film-shot {
-  display: block;
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-}
-
-.idx {
-  margin: 0.8rem 0 0;
-  color: var(--accent);
-  font-variant-numeric: tabular-nums;
-  letter-spacing: -0.03em;
-}
-
 .chapter {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(14rem, 0.9fr);
   gap: 2rem 3rem;
   align-items: center;
   padding-top: 4.5rem;
+}
+
+.chapter h3 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+}
+
+#trabajo + .chapter {
+  padding-top: 1.5rem;
 }
 
 .chapter-alt {
@@ -422,71 +363,14 @@ h3 {
 .chapter-art img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-}
-
-.projects {
-  display: grid;
-  gap: 0;
-  margin-top: 1.5rem;
-}
-
-.project-card {
-  border-top: 1px solid var(--line);
-  padding: 1.6rem 0;
-}
-
-.project-layout {
-  display: grid;
-  gap: 1.35rem;
-  align-items: center;
-}
-
-.project-copy h3 {
-  margin-bottom: 0.35rem;
-}
-
-.project-copy p {
-  max-width: 40rem;
-  margin: 0.3rem 0 0;
-}
-
-.project-shot {
-  margin: 0;
-  border-radius: 1.15rem;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  background: var(--stage);
-  box-shadow: 0 18px 48px color-mix(in srgb, var(--ink) 10%, transparent);
-}
-
-.project-shot a {
-  display: block;
-  color: inherit;
-}
-
-.project-shot img {
-  display: block;
-  width: 100%;
   aspect-ratio: 16 / 9;
   object-fit: cover;
-  vertical-align: middle;
+  object-position: left top;
 }
 
-@media (min-width: 801px) {
-  .project-layout {
-    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-    gap: 2rem;
-  }
-
-  .project-card:nth-child(even) .project-layout {
-    direction: rtl;
-  }
-
-  .project-card:nth-child(even) .project-layout > * {
-    direction: ltr;
-  }
+#inbike .chapter-art img {
+  aspect-ratio: 4 / 3;
+  object-position: center;
 }
 
 .logo-grid {
@@ -603,8 +487,36 @@ h3 {
     direction: ltr;
   }
 
-  .facts {
-    max-width: none;
+  .hero {
+    grid-template-columns: minmax(0, 1fr) clamp(4.5rem, 23vw, 8rem);
+    gap: 0 1rem;
+    padding-top: 2rem;
+  }
+
+  .hero-copy {
+    display: contents;
+  }
+
+  .hero-copy > * {
+    grid-column: 1 / -1;
+  }
+
+  .hero-copy > h1 {
+    grid-column: 1;
+    font-size: clamp(2.2rem, 11.6vw, 3.1rem);
+  }
+
+  .stage {
+    grid-area: 1 / 2;
+    border-radius: 1rem;
+  }
+
+  #experiencia,
+  #trabajo,
+  #habilidades,
+  #formacion,
+  #contacto {
+    scroll-margin-top: 6.5rem;
   }
 
   .specs div {
@@ -641,7 +553,6 @@ h3 {
   }
 
   .button:active,
-  .card-link:active,
   button:active,
   .logo-chip:hover,
   .logo-chip:active {
@@ -661,7 +572,6 @@ h3 {
   .site-header,
   .hero-actions,
   .skip,
-  .film-track,
   .chapter-art,
   .stage,
   .cv-download {
@@ -675,9 +585,10 @@ h3 {
 
   .hero,
   .block,
-  .chapter {
+  .chapter,
+  #trabajo + .chapter {
     max-width: none;
-    padding-top: 0;
+    padding-top: 1.2rem;
   }
 
   .hero {
@@ -696,16 +607,19 @@ h3 {
     font-size: 16pt;
   }
 
+  h3,
+  .chapter h3 {
+    font-size: 13pt;
+  }
+
   .chapter,
-  .project-card,
   .role {
     break-inside: avoid;
   }
 
-  .project-shot img {
-    max-height: 22rem;
-    object-fit: cover;
-    object-position: top;
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
   }
 
   a {

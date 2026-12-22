@@ -8,6 +8,10 @@ Página pública con la que Arturo Mandujano busca trabajo de desarrollo. Existe
 La página de contratación de Arturo.
 _Avoid_: currículum, galería de repositorios, sitio del concurso
 
+**CV**:
+El PDF de una página, en español y en inglés, que se descarga desde el portafolio. Dice los mismos hechos que la página.
+_Avoid_: imprimir la página
+
 **Caso**:
 Un trabajo contado con el problema, la parte que le tocó, la decisión y el resultado.
 _Avoid_: tarjeta, repositorio
@@ -17,7 +21,7 @@ Un sitio en el que Arturo trabajó, dicho con qué es y con qué está hecho.
 _Avoid_: caso, repositorio
 
 **Suitup**:
-El sitio público de kits de regalo y onboarding para empresas.
+El sitio público de kits de regalo y onboarding para empresas. Desde diciembre de 2026 solo informa; la compra vive en la tienda.
 _Avoid_: la tienda de PromoSelect
 
 **Tienda**:
@@ -29,7 +33,7 @@ El sistema con el que ventas arma la cotización, sigue el negocio y lo pasa a o
 _Avoid_: ERP, CRM
 
 **Coordinación**:
-Arturo sigue al frente de un equipo de 6 desarrolladores en PromoSelect. No es el puesto que la página ofrece.
+Arturo lideró un equipo de 6 desarrolladores en PromoSelect. Se cuenta en pasado y no es el puesto que la página ofrece.
 _Avoid_: gerencia, dirección
 
 **InBike**:
