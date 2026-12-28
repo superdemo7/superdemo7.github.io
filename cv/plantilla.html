@@ -19,7 +19,7 @@
     <style>
       @page {
         size: letter;
-        margin: 15mm 17mm;
+        margin: 12mm 17mm;
       }
 
       :root {
@@ -76,8 +76,8 @@
       }
 
       h2 {
-        margin: 5.2mm 0 2mm;
-        padding-top: 2.6mm;
+        margin: 3.2mm 0 1.2mm;
+        padding-top: 2mm;
         border-top: 0.3mm solid var(--line);
         color: var(--accent);
         font-size: 12.5pt;
@@ -101,35 +101,21 @@
       }
 
       .contacto {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.4mm 4.5mm;
-        margin-top: 2.6mm;
-        padding: 0;
+        margin-top: 2.2mm;
         color: var(--muted);
         font-size: 9pt;
-        list-style: none;
       }
 
-      .perfil {
-        margin-top: 3.6mm;
-      }
-
-      .fila {
-        display: flex;
-        justify-content: space-between;
-        gap: 6mm;
+      .linea {
         break-inside: avoid;
       }
 
-      .fila + .fila {
-        margin-top: 0.8mm;
+      .linea + .linea {
+        margin-top: 0.7mm;
       }
 
-      .fechas {
-        flex: none;
+      .empresa {
         color: var(--muted);
-        font-variant-numeric: tabular-nums;
       }
 
       .logros {
@@ -160,20 +146,6 @@
       .sitio a {
         color: var(--accent);
       }
-
-      .habilidades > div {
-        display: grid;
-        grid-template-columns: 36mm 1fr;
-        gap: 4mm;
-      }
-
-      .habilidades > div + div {
-        margin-top: 0.7mm;
-      }
-
-      .habilidades dt {
-        color: var(--muted);
-      }
     </style>
   </head>
   <body>
@@ -183,39 +155,41 @@
         <span data-i18n="es">Desarrollador full stack</span>
         <span data-i18n="en">Full-stack developer</span>
       </p>
-      <ul class="contacto">
-        <li>Guadalajara, Jalisco, <span data-i18n="es">México</span><span data-i18n="en">Mexico</span></li>
-        <li><a href="mailto:ajmv25798@live.com">ajmv25798@live.com</a></li>
-        <li><a href="tel:+523314768218">+52 33 1476 8218</a></li>
-        <li><a href="https://superdemo7.github.io/">superdemo7.github.io</a></li>
-        <li><a href="https://github.com/superdemo7">github.com/superdemo7</a></li>
-      </ul>
-      <p class="perfil">
-        <span data-i18n="es">Llevo más de 8 años construyendo el e-commerce y la plataforma comercial de PromoSelect, desde que alguien busca un producto hasta que se factura. Busco trabajo de desarrollo web: remoto, con empresas de México o del extranjero, o presencial en la zona metropolitana de Guadalajara.</span>
-        <span data-i18n="en">I have spent more than 8 years building PromoSelect’s e-commerce store and commercial platform, from the first product search to the final invoice. I am looking for web development work: remote, with companies in Mexico or abroad, or on-site in the Guadalajara area.</span>
+      <p class="contacto">
+        Guadalajara, Jalisco, <span data-i18n="es">México</span><span data-i18n="en">Mexico</span>
+        | <a href="mailto:ajmv25798@live.com">ajmv25798@live.com</a>
+        | <a href="tel:+523314768218">+52 33 1476 8218</a>
+        | <a href="https://superdemo7.github.io/">superdemo7.github.io</a>
+        | <a href="https://github.com/superdemo7">github.com/superdemo7</a>
       </p>
     </header>
 
     <section>
-      <h2><span data-i18n="es">Experiencia</span><span data-i18n="en">Experience</span></h2>
-      <div class="fila">
-        <h3>
-          <span data-i18n="es">Desarrollador web, PromoSelect</span>
-          <span data-i18n="en">Web developer, PromoSelect</span>
-        </h3>
-        <p class="fechas">
-          <span data-i18n="es">agosto 2018 – actualidad</span>
-          <span data-i18n="en">August 2018 – present</span>
-        </p>
-      </div>
+      <h2><span data-i18n="es">Resumen</span><span data-i18n="en">Summary</span></h2>
+      <p>
+        <span data-i18n="es">Desarrollador full stack con más de 8 años de experiencia en e-commerce. Construyo tiendas en línea, APIs REST y paneles administrativos con PHP, Symfony, Vue, Nuxt, React, Next.js y TypeScript. Lideré un equipo de 6&nbsp;desarrolladores. Busco trabajo remoto (UTC−6) con empresas de México o del extranjero, o presencial en la zona metropolitana de Guadalajara.</span>
+        <span data-i18n="en">Full-stack developer with more than 8 years of experience in e-commerce. I build online stores, REST APIs and admin panels with PHP, Symfony, Vue, Nuxt, React, Next.js and TypeScript. I have led a team of 6&nbsp;developers. I am looking for remote work (UTC−6) with companies in Mexico or abroad, or on-site work in the Guadalajara area.</span>
+      </p>
+    </section>
+
+    <section>
+      <h2><span data-i18n="es">Experiencia laboral</span><span data-i18n="en">Work experience</span></h2>
+      <h3>
+        <span data-i18n="es">Desarrollador web (full stack) | PromoSelect</span>
+        <span data-i18n="en">Web developer (full stack) | PromoSelect</span>
+      </h3>
+      <p class="empresa">
+        <span data-i18n="es">E-commerce de artículos promocionales | agosto 2018 – actualidad</span>
+        <span data-i18n="en">E-commerce for promotional products | August 2018 – present</span>
+      </p>
       <ul class="logros">
         <li>
-          <span data-i18n="es">Dirigí la arquitectura y el desarrollo full stack de la tienda en línea (Next.js, React, Algolia), con más de 15,000 productos activos de 77 proveedores, y lideré un equipo de 6&nbsp;desarrolladores.</span>
-          <span data-i18n="en">I directed the architecture and full-stack development of the online store (Next.js, React, Algolia), with more than 15,000 active products from 77 suppliers, and led a team of 6&nbsp;developers.</span>
+          <span data-i18n="es">Dirigí la arquitectura y el desarrollo full stack de la tienda en línea (Next.js, React, TypeScript, Algolia), con más de 15,000 productos activos de 77 proveedores, y lideré un equipo de 6&nbsp;desarrolladores.</span>
+          <span data-i18n="en">I directed the architecture and full-stack development of the online store (Next.js, React, TypeScript, Algolia), with more than 15,000 active products from 77 suppliers, and led a team of 6&nbsp;developers.</span>
         </li>
         <li>
-          <span data-i18n="es">Soy el autor principal del backend y del admin (PHP, Symfony, Vue, Nuxt) con los que ventas arma la cotización, sigue el negocio y lo convierte en orden: más de 4,000 cotizaciones y 1,300 órdenes en 2026.</span>
-          <span data-i18n="en">I am the principal author of the backend and the admin (PHP, Symfony, Vue, Nuxt) that sales uses to build a quote, follow the deal and turn it into an order: more than 4,000 quotes and 1,300 orders in 2026.</span>
+          <span data-i18n="es">Soy el autor principal del backend y del admin, que inicié en 2021 (PHP, Symfony, API REST, Vue, Nuxt). Ventas los usa para cotizar, dar seguimiento y generar la orden: más de 4,000 cotizaciones y 1,300 órdenes en 2026.</span>
+          <span data-i18n="en">I am the principal author of the backend and the admin, which I started in 2021 (PHP, Symfony, REST API, Vue, Nuxt). Sales uses them to quote, follow up and create the order: more than 4,000 quotes and 1,300 orders in 2026.</span>
         </li>
         <li>
           <span data-i18n="es">Diseñé y construí el flujo de cotización, el checkout en dos pasos, los pagos con Openpay y la facturación electrónica (Alegra/SAT).</span>
@@ -226,27 +200,27 @@
           <span data-i18n="en">I integrated Algolia to optimize catalog performance and connected the commercial operation to Zoho CRM.</span>
         </li>
         <li>
-          <span data-i18n="es">Implementé CI/CD con GitLab, entornos en Docker y metodología ágil.</span>
-          <span data-i18n="en">I set up CI/CD with GitLab, Docker environments, and agile ways of working.</span>
+          <span data-i18n="es">Implementé CI/CD (GitLab CI, GitHub Actions), Docker, pruebas automatizadas (PHPUnit, Vitest) y metodología ágil.</span>
+          <span data-i18n="en">I set up CI/CD (GitLab CI, GitHub Actions), Docker, automated tests (PHPUnit, Vitest), and agile ways of working.</span>
         </li>
         <li>
-          <span data-i18n="es">Desarrollé soluciones internas con inteligencia artificial para la productividad y la toma de decisiones.</span>
-          <span data-i18n="en">I built internal AI solutions for productivity and decision-making.</span>
+          <span data-i18n="es">Integré inteligencia artificial en la operación: categorización automática de productos (OpenAI), imágenes de kits (Gemini) y herramientas MCP con las que un agente actualiza el catálogo.</span>
+          <span data-i18n="en">I integrated AI into daily operations: automatic product categorization (OpenAI), kit images (Gemini), and MCP tools that let an AI agent update the catalog.</span>
         </li>
       </ul>
     </section>
 
     <section>
-      <h2><span data-i18n="es">Sitios en línea</span><span data-i18n="en">Live sites</span></h2>
+      <h2><span data-i18n="es">Proyectos</span><span data-i18n="en">Projects</span></h2>
       <p class="sitio">
         <strong>PromoSelect</strong>, <a href="https://promoselect.com.mx/">promoselect.com.mx</a>.
-        <span data-i18n="es">Tienda de artículos promocionales: buscador, listado, checkout y pago en línea. Next.js, React, Algolia.</span>
-        <span data-i18n="en">Store for promotional products: search, listing, checkout and online payment. Next.js, React, Algolia.</span>
+        <span data-i18n="es">Tienda en línea: buscador, listado, checkout y pago. Next.js, React, Algolia.</span>
+        <span data-i18n="en">Online store: search, listing, checkout and payment. Next.js, React, Algolia.</span>
       </p>
       <p class="sitio">
         <strong>InBike Studio</strong>, <a href="https://www.inbikestudio.com/">inbikestudio.com</a>.
-        <span data-i18n="es">Sitio de un estudio de ciclismo indoor: clases, membresías y reserva desde la cuenta. Fui el autor. Next.js.</span>
-        <span data-i18n="en">Site for an indoor cycling studio: classes, memberships and booking from the account. I built it. Next.js.</span>
+        <span data-i18n="es">Clases, membresías y reservas de un estudio de ciclismo. Fui el autor. Next.js.</span>
+        <span data-i18n="en">Classes, memberships and booking for a cycling studio. I built it. Next.js.</span>
       </p>
       <p class="sitio">
         <strong>Suitup</strong>, <a href="https://suitupmx.com/">suitupmx.com</a>.
@@ -256,59 +230,25 @@
     </section>
 
     <section>
-      <h2><span data-i18n="es">Habilidades</span><span data-i18n="en">Skills</span></h2>
-      <dl class="habilidades">
-        <div>
-          <dt><span data-i18n="es">Lenguajes</span><span data-i18n="en">Programming</span></dt>
-          <dd>PHP, JavaScript, TypeScript</dd>
-        </div>
-        <div>
-          <dt>Frontend</dt>
-          <dd>Vue, Nuxt, React, Next.js</dd>
-        </div>
-        <div>
-          <dt><span data-i18n="es">Backend y búsqueda</span><span data-i18n="en">Backend and search</span></dt>
-          <dd>Symfony, Algolia</dd>
-        </div>
-        <div>
-          <dt>DevOps</dt>
-          <dd>Docker, GitLab CI, Grafana, Loki</dd>
-        </div>
-        <div>
-          <dt><span data-i18n="es">Calidad</span><span data-i18n="en">Code quality</span></dt>
-          <dd>PHPUnit, Psalm, Composer, Renovate</dd>
-        </div>
-        <div>
-          <dt><span data-i18n="es">Datos</span><span data-i18n="en">Data</span></dt>
-          <dd>
-            <span data-i18n="es">Analítica y modelado de datos</span>
-            <span data-i18n="en">Data analytics and data modeling</span>
-          </dd>
-        </div>
-        <div>
-          <dt><span data-i18n="es">Idiomas</span><span data-i18n="en">Languages</span></dt>
-          <dd>
-            <span data-i18n="es">Español nativo, inglés avanzado</span>
-            <span data-i18n="en">Native Spanish, advanced English</span>
-          </dd>
-        </div>
-      </dl>
+      <h2><span data-i18n="es">Habilidades técnicas</span><span data-i18n="en">Technical skills</span></h2>
+      <p class="linea"><strong><span data-i18n="es">Lenguajes:</span><span data-i18n="en">Programming languages:</span></strong> PHP, JavaScript, TypeScript, SQL.</p>
+      <p class="linea"><strong>Frontend:</strong> Vue, Nuxt, React, Next.js, Tailwind CSS.</p>
+      <p class="linea"><strong>Backend:</strong> <span data-i18n="es">Symfony, Doctrine, API REST, Strapi, Supabase.</span><span data-i18n="en">Symfony, Doctrine, REST APIs, Strapi, Supabase.</span></p>
+      <p class="linea"><strong><span data-i18n="es">Datos y búsqueda:</span><span data-i18n="en">Data and search:</span></strong> PostgreSQL, MySQL, Algolia, <span data-i18n="es">modelado de datos, analítica.</span><span data-i18n="en">data modeling, analytics.</span></p>
+      <p class="linea"><strong>DevOps:</strong> Git, Docker, GitLab CI, GitHub Actions, Grafana, Loki.</p>
+      <p class="linea"><strong><span data-i18n="es">Pruebas y calidad:</span><span data-i18n="en">Testing and code quality:</span></strong> PHPUnit, Vitest, Psalm, Composer, Renovate.</p>
+      <p class="linea"><strong><span data-i18n="es">Inteligencia artificial:</span><span data-i18n="en">Artificial intelligence:</span></strong> OpenAI, Gemini, MCP, Claude Code.</p>
+      <p class="linea"><strong><span data-i18n="es">Idiomas:</span><span data-i18n="en">Languages:</span></strong> <span data-i18n="es">español nativo, inglés avanzado.</span><span data-i18n="en">native Spanish, advanced English.</span></p>
     </section>
 
     <section>
-      <h2><span data-i18n="es">Formación</span><span data-i18n="en">Education</span></h2>
-      <div class="fila">
-        <p>
-          <strong><span data-i18n="es">Licenciatura en ingeniería de software</span><span data-i18n="en">Bachelor’s degree in software engineering</span></strong>, CETI, Guadalajara. <span data-i18n="es">Titulado.</span><span data-i18n="en">Degree awarded.</span>
-        </p>
-        <p class="fechas">2018 – 2022</p>
-      </div>
-      <div class="fila">
-        <p>
-          <strong><span data-i18n="es">Bachillerato técnico</span><span data-i18n="en">Technical high school</span></strong>, CETI, Guadalajara
-        </p>
-        <p class="fechas">2013 – 2018</p>
-      </div>
+      <h2><span data-i18n="es">Formación académica</span><span data-i18n="en">Education</span></h2>
+      <p class="linea">
+        <strong><span data-i18n="es">Licenciatura en ingeniería de software</span><span data-i18n="en">Bachelor’s degree in software engineering</span></strong>, CETI, Guadalajara | 2018 – 2022 | <span data-i18n="es">Titulado.</span><span data-i18n="en">Degree awarded.</span>
+      </p>
+      <p class="linea">
+        <strong><span data-i18n="es">Bachillerato técnico</span><span data-i18n="en">Technical high school</span></strong>, CETI, Guadalajara | 2013 – 2018.
+      </p>
     </section>
   </body>
 </html>

@@ -9,7 +9,7 @@ La página de contratación de Arturo.
 _Avoid_: currículum, galería de repositorios, sitio del concurso
 
 **CV**:
-El PDF de una página, en español y en inglés, que se descarga desde el portafolio. Dice los mismos hechos que la página.
+El PDF de una página, en español y en inglés, que se descarga desde el portafolio. Dice los mismos hechos que la página. Va en una sola columna de texto corrido para que los filtros automáticos lo lean en orden.
 _Avoid_: imprimir la página
 
 **Caso**:
@@ -49,11 +49,11 @@ Español nativo e inglés avanzado.
 _Avoid_: porcentaje, nivel intermedio
 
 **DevOps**:
-Docker, GitLab CI, y la observabilidad de producción con Grafana y Loki.
+Docker, GitLab CI, GitHub Actions, y la observabilidad de producción con Grafana y Loki.
 _Avoid_: el inventario de sitios del servidor
 
-**Experiencia de desarrollo**:
-Psalm, PHPUnit, Composer y Renovate en el flujo del backend.
+**Pruebas y calidad**:
+PHPUnit, Psalm, Composer y Renovate en el backend; Vitest en la tienda.
 _Avoid_: porcentaje
 
 **Ágil**:
